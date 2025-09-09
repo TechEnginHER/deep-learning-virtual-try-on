@@ -1,0 +1,13 @@
+opencv-python
+numpy
+Pillow
+mediapipe
+rembg
+scikit-image
+matplotlib
+pandas
+statsmodels
+scipy
+streamlit
+tqdm
+lpips
